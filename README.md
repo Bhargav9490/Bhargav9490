@@ -19,7 +19,7 @@
 - 📊 Open to Work with Open Source Projects like any automation with Security Tools. 
 - 🐧 Ask me about the Linux Commands and Protocols, SIEM Infrastructure and SOC Operations
 - 📫 How to reach me: **bhargavu720@gmail.com**
-- 📄 Check out my resume for more details: **[My Resume](https://drive.google.com/file/d/1jcIb2ydASW-AWh0BsJoHoWH4DkimRI44/view)**
+- 📄 Check out my resume for more details: **[My Resume](https://github.com/Bhargav9490/Bhargav9490/blob/main/Bhargav_Resume.pdf)**
 - ⚙️ Interested in **SOC automation & blue team engineering **
 
 <p align="center">
