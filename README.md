@@ -29,9 +29,9 @@
   <a href="mailto:bhargavu720@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://drive.google.com/file/d/1jcIb2ydASW-AWh0BsJoHoWH4DkimRI44/view">
-    <img src="https://img.shields.io/badge/Resume-View%20PDF-4CAF50?style=for-the-badge&logo=googledocs&logoColor=white"/>
-  </a>
+ <a href="https://github.com/Bhargav9490/Bhargav9490/raw/main/Bhargav_Resume.pdf">
+   <img src="https://img.shields.io/badge/Resume-View%20PDF-4CAF50?style=for-the-badge&logo=googledocs&logoColor=white"/>
+ </a>
 </p>
 
 ---
